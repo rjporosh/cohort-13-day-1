@@ -1,0 +1,9 @@
+[project]
+name = "bankmind-single-agent"
+version = "1.0.0"
+description = "Single-agent banking data analyst with predefined read-only database tools"
+requires-python = ">=3.10"
+dependencies = ["openai>=1.30.0", "streamlit>=1.35.0", "python-dotenv>=1.0.0"]
+
+[tool.ruff]
+line-length = 110
