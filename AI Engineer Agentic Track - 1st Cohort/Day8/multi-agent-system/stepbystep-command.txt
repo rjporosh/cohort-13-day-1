@@ -1,0 +1,36 @@
+python3 -m venv .venv
+source .venv/bin/activate
+
+pip install --upgrade pip
+
+pip install openai python-dotenv langfuse
+
+python token_cost.py
+
+python token_cost_using_langfuse.py
+
+=====
+this worked
+=====
+
+python3 -m venv .venv
+
+source .venv/bin/activate
+
+python -m pip install --upgrade pip
+
+python -m pip install openai python-dotenv langfuse
+
+python -c "import openai, dotenv, langfuse; print('All packages installed successfully!')"
+
+
+python token_cost.py
+
+python token_cost_using_langfuse.py
+
+======
+Terminal off kore on korle notun kore ja korte hobe
+===
+cd ~/Downloads/cohort-13-practice/A/Day8/multi-agent-system
+
+source .venv/bin/activate

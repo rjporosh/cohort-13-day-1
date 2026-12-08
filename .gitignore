@@ -1,6 +1,33 @@
-.DS_Store
-# Secrets
-**/OPENAI_API_KEY.txt
-.env
-.env.*
+# Secret files
+**/env
+**/.env
+
+# Environment templates
 !.env.example
+!.env.template
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# API keys and secrets
+**/OPENAI_API_KEY.txt
+day8/OPENAI_API_KEY.txt
+
+# Environment files
+**/env
+**/.env
+**/.env.*
