@@ -1,0 +1,7 @@
+You can Run with inspector but not necessary for client, It can communicate directly
+npx @modelcontextprotocol/inspector
+
+Add server
+Server ID	task-management
+Transport	streamable-http
+URL	http://127.0.0.1:8000/mcp
