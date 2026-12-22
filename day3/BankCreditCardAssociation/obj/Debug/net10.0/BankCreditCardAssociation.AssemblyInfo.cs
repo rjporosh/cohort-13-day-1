@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BankCreditCardAssociation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d34feb94629ff9d1308943911c4f940861c9b7cd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c71a132c7b413a9e899327562f6cd29c729ac48b")]
 [assembly: System.Reflection.AssemblyProductAttribute("BankCreditCardAssociation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BankCreditCardAssociation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
